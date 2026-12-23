@@ -1,4 +1,4 @@
-1. About 1,400 recombination events in lemon sole and about 660 in European plaice after filtering.
+1. About 1,409 recombination events in lemon sole and about 663 in European plaice after filtering.
 2. Recombination density varied along contigs, in broad diffuse regions rather than sharp peaks. No clear hotspots were found.
 3. Motif analysis found enriched motifs in each species but no specific motif shared between them. Teleosts such as these lack PRDM9, so a PRDM9-type motif was not expected.
 
