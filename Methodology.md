@@ -6,7 +6,7 @@
 Species | Technology | Samples
 -- | -- | --
 Lemon sole (Microstomus kitt) | Oxford Nanopore | sperm (haploid) and gill (diploid, used as a somatic control)
-European plaice (Pleuronectes platessa) | PacBio HiFi | sperm
+European plaice (Pleuronectes platessa) | PacBio HiFi | sperm and gill 
 
 </div>
 
