@@ -1,4 +1,4 @@
-Direct detection of meiotic recombination in two flatfish species using long-read sequencing
+**Direct detection of meiotic recombination in two flatfish species using long-read sequencing**
 
 MSc thesis project, Bioinformatics, Uppsala University (30 credits, 2026). Supervisor: Carl-Johan Rubin.
 
